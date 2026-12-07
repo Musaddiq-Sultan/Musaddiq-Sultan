@@ -16,7 +16,7 @@
 
 </div>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <h2 align="center">01 &nbsp; / &nbsp; About Me</h2>
 
@@ -71,7 +71,7 @@ Gaming, hanging out, studying, and exploring interesting technology.
 </tr>
 </table>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <h2 align="center">02 &nbsp; / &nbsp; Tech Stack</h2>
 
@@ -81,6 +81,7 @@ Gaming, hanging out, studying, and exploring interesting technology.
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
 <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
 <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin"/>
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
 <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++"/>
 <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white" alt="C Sharp"/>
@@ -108,7 +109,30 @@ Gaming, hanging out, studying, and exploring interesting technology.
 <img src="https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white" alt="Vim"/>
 </p>
 
-<hr/>
+<h3>🗺️ Stack Map</h3>
+
+<table>
+<tr>
+<td width="34%" align="center" valign="top">
+<strong>Languages</strong>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=py,java,kotlin,go,c,cpp,cs,bash&perline=4&theme=dark" alt="Languages"/>
+</td>
+<td width="33%" align="center" valign="top">
+<strong>Web & Data</strong>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=html,css,fastapi,mysql,md&perline=5&theme=dark" alt="Web and data"/>
+<br/><sub>+ TinyDB · Tkinter</sub>
+</td>
+<td width="33%" align="center" valign="top">
+<strong>Systems & Tools</strong>
+<br/><br/>
+<img src="https://skillicons.dev/icons?i=linux,git,vim&perline=3&theme=dark" alt="Systems and tools"/>
+</td>
+</tr>
+</table>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <h2 align="center">03 &nbsp; / &nbsp; Projects & Experiments</h2>
 
@@ -194,16 +218,14 @@ Experiments with scripts and utilities for Linux maintenance, troubleshooting, a
 <a href="https://github.com/Musaddiq-Sultan?tab=repositories"><img src="https://img.shields.io/badge/Explore-All_Repositories-111827?style=for-the-badge&logo=github&logoColor=67E8F9" alt="Explore repositories"/></a>
 </div>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <h2 align="center">04 &nbsp; / &nbsp; GitHub Analytics</h2>
 
 <table>
 <tr>
 <td width="50%" valign="top" align="center">
-<a href="https://github.com/Musaddiq-Sultan">
-<img src="https://github-readme-stats.vercel.app/api?username=Musaddiq-Sultan&show_icons=true&hide_rank=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=818CF8&icon_color=67E8F9" width="100%" alt="GitHub statistics"/>
-</a>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Musaddiq-Sultan&theme=github_dark" width="100%" alt="GitHub statistics"/>
 </td>
 <td width="50%" valign="top" align="center">
 <a href="https://github.com/Musaddiq-Sultan">
@@ -212,15 +234,31 @@ Experiments with scripts and utilities for Linux maintenance, troubleshooting, a
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Musaddiq-Sultan&theme=github_dark" width="100%" alt="Repositories per language"/>
+</td>
+<td width="50%" valign="top" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Musaddiq-Sultan&theme=github_dark" width="100%" alt="Most commit language"/>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Musaddiq-Sultan&theme=github_dark" width="100%" alt="Profile details"/>
+</td>
+<td width="50%" valign="top" align="center">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Musaddiq-Sultan&theme=github_dark&utcOffset=5" width="100%" alt="Productive time of day"/>
+</td>
+</tr>
+<tr>
 <td colspan="2" align="center">
 <a href="https://github.com/Musaddiq-Sultan">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Musaddiq-Sultan&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=818CF8" width="65%" alt="Most-used programming languages"/>
+<img src="https://ghchart.rshah.org/818CF8/Musaddiq-Sultan" width="100%" alt="GitHub contribution calendar"/>
 </a>
 </td>
 </tr>
 </table>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <h2 align="center">05 &nbsp; / &nbsp; Interests</h2>
 
@@ -257,7 +295,7 @@ Experiments with scripts and utilities for Linux maintenance, troubleshooting, a
 </tr>
 </table>
 
-<hr/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:818CF8,100:67E8F9" width="100%" alt="divider"/>
 
 <div align="center">
 
